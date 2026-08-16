@@ -1,7 +1,7 @@
 # Polysemy – Semantic Change in German Words
 
 Code repository for the master's thesis:  
-Making Sense if Meaning: Psycholinguistic Predictors of Semantic Change in 20th-Century German.  
+Making Sense of Meaning: Psycholinguistic Predictors of Semantic Change in 20th-Century German.  
 University of Vienna, 2026
 
 ---
